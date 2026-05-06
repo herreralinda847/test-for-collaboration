@@ -1,6 +1,6 @@
 ---
 title: "testing collaboration"
-author: "Erick Morales Oyola"
+author: "Erick Morales Oyola, Linda Herrera"
 format: pdf
 ---
 
