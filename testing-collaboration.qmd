@@ -1,0 +1,6 @@
+---
+title: "testing collaboration"
+author: "Erick Morales Oyola"
+format: pdf
+---
+
